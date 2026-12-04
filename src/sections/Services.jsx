@@ -1,0 +1,4 @@
+import { PanelsTopLeft, Server, Braces, Workflow } from 'lucide-react'
+import Section, { Reveal } from '../components/Section'
+const services = [[PanelsTopLeft, 'Frontend Development', 'Building responsive and user-friendly web interfaces.'], [Server, 'Backend Development', 'Building scalable backend applications and business logic.'], [Braces, 'REST API Development', 'Designing and integrating reliable RESTful APIs.'], [Workflow, 'System Integration', 'Connecting external services and business workflows.']]
+export default function Services() { return <Section id="services" label="WHAT I DO" title={<>Building complete<br /><span className="muted-heading">digital solutions.</span></>}><div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">{services.map(([Icon, title, description], index) => <Reveal delay={index * 0.08} className="service-card" key={title}><Icon size={26} strokeWidth={1.5} /><h3>{title}</h3><p>{description}</p></Reveal>)}</div></Section> }
