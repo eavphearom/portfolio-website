@@ -80,13 +80,17 @@ export const projects = [
       "Product management and product variants",
       "Shopping cart and checkout",
       "Order management",
-      "ABA PayWay sandbox integration"
+      "ABA PayWay sandbox integration",
+      "Telegram bot notifications",
+      "OAuth authentication"
     ],
-    "contribution": "Built a personal e-commerce project with React and Spring Boot, including product and order workflows and a sandbox payment integration.",
+    "contribution": "Built a personal e-commerce project with React and Spring Boot, including product and order workflows, a sandbox payment integration, Telegram bot notifications, and OAuth authentication.",
     "technologies": [
       "Spring Boot",
       "React.js",
-      "PostgreSQL"
+      "PostgreSQL",
+      "Telegram Bot API",
+      "OAuth"
     ],
     "flow": [
       "React storefront",
@@ -110,13 +114,17 @@ export const projects = [
       "Product catalogs and variants",
       "Inventory management",
       "Shopping cart and checkout",
-      "Order management"
+      "Order management",
+      "Telegram bot notifications",
+      "OAuth authentication"
     ],
-    "contribution": "Built a personal footwear e-commerce application using a React frontend and Flask backend.",
+    "contribution": "Built a personal footwear e-commerce application using a React frontend and Flask backend, with Telegram bot notifications and OAuth authentication.",
     "technologies": [
       "Flask",
       "React.js",
-      "Supabase"
+      "Supabase",
+      "Telegram Bot API",
+      "OAuth"
     ],
     "flow": [
       "React storefront",
