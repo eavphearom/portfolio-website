@@ -278,3 +278,27 @@ footer { padding: 45px 0 24px; background: #070a0d; }.footer-top { display: flex
 @media (prefers-reduced-motion: reduce) {
   .scroll-progress, .timeline-progress { box-shadow: none; }
 }
+
+.contact-form .button:disabled { cursor: not-allowed; opacity: .55; transform: none; box-shadow: none; }
+.contact-form input:disabled, .contact-form textarea:disabled { opacity: .65; }
+.form-status.is-success { border-color: #2d7966; background: #0d2823; color: #8ee0c1; }
+
+/* Direct contact cards */
+.contact-direct-layout { display: grid; grid-template-columns: .85fr 1.25fr; align-items: start; gap: 64px; }
+.contact-channel-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.contact-channel-wide { grid-column: 1 / -1; }
+.contact-channel { display: flex; height: 100%; gap: 16px; padding: 24px; border: 1px solid #253944; border-radius: 12px; background: linear-gradient(135deg, #111e27, #0b1219); transition: border-color .25s, transform .25s, box-shadow .25s; }
+a.contact-channel:hover { transform: translateY(-4px); border-color: #00e5ff88; box-shadow: 0 8px 30px #00e5ff09; }
+.contact-channel-primary { border-color: #00b7cf55; background: linear-gradient(120deg, #10323b, #0b1720); }
+.contact-channel-icon { display: grid; place-items: center; flex: 0 0 44px; height: 44px; border-radius: 10px; border: 1px solid #00e5ff22; background: #00e5ff08; color: var(--cyan); }
+.contact-channel-content { display: grid; min-width: 0; gap: 8px; }
+.contact-channel-content strong { font: 500 21px 'Space Grotesk', sans-serif; color: #eef5f8; }
+.contact-channel-content > span { font-size: 13px; color: #99acb9; line-height: 1.65; overflow-wrap: anywhere; }
+.contact-channel-content .contact-channel-action { color: var(--cyan); font-size: 12px; margin-top: 8px; }
+.contact-channel.unavailable { opacity: .65; }
+.contact-channel.unavailable .contact-channel-action { color: #8c9fab; }
+.contact-github { display: inline-flex; align-items: center; gap: 9px; margin-top: 30px; font-size: 14px; color: var(--cyan); }
+.contact-copy .contact-gmail-note { font-size: 12px; margin-top: 28px; color: #8096a5; }
+@media (max-width: 1024px) { .contact-direct-layout { gap: 30px; grid-template-columns: 1fr 1.3fr; }.contact-channel { padding: 19px; gap: 12px; } }
+@media (max-width: 800px) { .contact-direct-layout { grid-template-columns: 1fr; gap: 32px; } }
+@media (max-width: 480px) { .contact-channel-grid { grid-template-columns: 1fr; }.contact-channel-wide { grid-column: auto; } }

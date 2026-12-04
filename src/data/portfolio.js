@@ -3,6 +3,10 @@ export const profile = {
   "name": "Eav Phearom",
   "email": "eavphearom168@gmail.com",
   "portrait": "/images/eav-phearom.jpg",
+  "contactSocials": {
+    "Facebook": "https://www.facebook.com/share/1dNwDfEeq8/?mibextid=wwXIfr",
+    "TikTok": "https://www.tiktok.com/@phearom_eav"
+  },
   "socials": {
     "GitHub": "https://github.com/eavphearom",
     "LinkedIn": "https://www.linkedin.com/in/phearom-eav-4099432b2",
@@ -165,12 +169,12 @@ export const projects = [
     "technologies": [
       "Laravel",
       "REST APIs",
-      "MySQL"
+      "PostgreSQL",
     ],
     "flow": [
       "POS interface",
       "Laravel modules / REST APIs",
-      "MySQL"
+      "PostgreSQL"
     ]
   }
 ]

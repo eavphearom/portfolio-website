@@ -1,4 +1,4 @@
-﻿# Eav Phearom — Developer Portfolio
+# Eav Phearom — Developer Portfolio
 
 A responsive React + Vite portfolio with Tailwind CSS, Motion, Lucide icons, and locally bundled fonts. No backend is required.
 
@@ -40,19 +40,17 @@ Edit `src/data/portfolio.js`:
 - Review project contributions and the illustrative workflow diagrams.
 - Add your production URL and a social-sharing image to `index.html` when hosting is configured.
 
-## Contact delivery
+## Contact links
 
-The default form validates required fields, email format, message length and whitespace. It never claims to send a message. With `profile.email` configured, submission opens a mailto draft in the visitor's email client, where they must send it themselves.
+The Contact section uses direct Gmail, Telegram, LinkedIn, Facebook, and TikTok cards. Gmail opens a compose window addressed to `profile.email`; visitors sign in and send their own message. GitHub is shown separately.
 
-For direct delivery, connect a hosted form service (such as Formspree) or your own endpoint in `src/sections/Contact.jsx`:
-1. Create and verify your form endpoint with the provider.
-2. Submit the validated name/email/subject/message using `fetch`.
-3. Add pending and failure states; display success only after a successful provider response.
-4. Configure spam protection and allowed origins with the provider. Keep secret API keys on a server, never in Vite client variables.
+Edit `src/data/portfolio.js`: `profile.socials` contains existing social links, and `profile.contactSocials` contains Facebook and TikTok URLs. Missing links display an unavailable state instead of navigating to an invented profile.
+
+Web3Forms is no longer called by the Contact section. Its previous service module and local environment configuration are unused; no form-service key is needed for the contact cards.
 
 ## Accessibility and interactions
 
-Includes a keyboard skip link, semantic section landmarks, visible focus states, active navigation, a mobile menu that closes on Escape, native modal focus containment/Escape dismissal, reduced-motion support, and labeled form controls. The code editor is a visual profile demonstration; Run profile changes its local terminal output and does not execute arbitrary code.
+Includes a keyboard skip link, semantic section landmarks, visible focus states, active navigation, a mobile menu that closes on Escape, native modal focus containment/Escape dismissal, reduced-motion support, and accessible contact links. The code editor is a visual profile demonstration; Run profile changes its local terminal output and does not execute arbitrary code.
 
 ## Deployment
 
