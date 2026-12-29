@@ -5,7 +5,7 @@ import { Code2 } from 'lucide-react'
 const links = ['Home', 'About', 'Skills', 'Projects', 'Experience', 'Contact']
 
 export function Logo() {
-  return <a href="#home" className="logo" aria-label="Eav Phearom home"><span><Code2 size={22} /></span>EAV<span className="logo-dot">.</span></a>
+  return <a href="#home" className="logo" aria-label="Eav Phearom home"><span><Code2 size={22} /></span>PHEAROM<span className="logo-dot">.</span></a>
 }
 
 export default function Navbar() {

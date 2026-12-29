@@ -58,6 +58,7 @@ export const skills = [
       "Vercel",
       "OAuth 2.0",
       "ABA PayWay Sandbox",
+      "Telegram Bot API",
       "Hoppscotch",
       "Figma"
     ]
