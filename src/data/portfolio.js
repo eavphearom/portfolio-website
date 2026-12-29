@@ -160,30 +160,40 @@ export const projects = [
     ]
   },
   {
-    "id": "professional-work",
-    "name": "GTech Cambodia",
-    "category": "POS & business systems",
-    "type": "Company contribution",
-    "preview": "pos",
-    "screenshot": "",
-    "github": null,
+    "id": "voxa-ai",
+    "name": "VOXA AI",
+    "category": "AI meeting assistant",
+    "type": "Personal project",
+    "screenshot": "/images/VOXA AI Speech-to-Text Showcase.png",
+    "imageKind": "Project artwork",
+    "imageFit": "contain",
+    "github": "https://github.com/eavphearom/voxa-ai",
+    "backendGithub": "https://github.com/eavphearom/voxa-api",
     "demo": null,
-    "description": "Professional backend contributions to Laravel-based POS and e-commerce systems at GTech Cambodia.",
+    "description": "An AI-powered meeting workspace that turns recordings into multilingual transcripts, summaries, and interactive insights.",
     "features": [
-      "POS Motor: purchasing, inventory, stock management, sales commission, and loan tracking modules",
-      "E-commerce: wholesale sales orders, invoices, sales returns, payments, and checkout workflows",
-      "POS Rice: inventory and purchasing modules, RESTful API and database performance improvements"
+      "Record meetings in the browser or upload audio and video files",
+      "Multilingual transcription with Faster-Whisper and speaker diarization integration with Pyannote",
+      "AI-generated meeting summaries and conversational assistance with Gemini",
+      "Meeting history with search, date filters, and folders",
+      "Email/password and Google sign-in with JWT authentication",
+      "Background meeting processing with Celery and Redis"
     ],
-    "contribution": "As a Junior Backend Developer at GTech Cambodia, developed and maintained Laravel-based POS systems and RESTful APIs. Collaborated with cross-functional teams to resolve production issues and maintain clean, scalable code following SOLID principles. These projects were team contributions.",
+    "contribution": "Developed VOXA AI with a React frontend and Django REST API, connecting meeting recording and uploads to background transcription and AI processing. Implemented meeting organization, authentication, profile management, and a responsive interface for reviewing transcripts and interacting with AI.",
     "technologies": [
-      "Laravel",
-      "REST APIs",
+      "React",
+      "Django REST Framework",
       "PostgreSQL",
+      "Faster-Whisper",
+      "Gemini",
+      "Celery / Redis"
     ],
     "flow": [
-      "POS interface",
-      "Laravel modules / REST APIs",
-      "PostgreSQL"
+      "Record or upload in React",
+      "Django REST API",
+      "Celery + Redis tasks",
+      "Transcription + AI processing",
+      "Save and review meeting insights"
     ]
   }
 ]

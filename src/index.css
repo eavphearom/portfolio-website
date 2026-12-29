@@ -302,3 +302,7 @@ a.contact-channel:hover { transform: translateY(-4px); border-color: #00e5ff88; 
 @media (max-width: 1024px) { .contact-direct-layout { gap: 30px; grid-template-columns: 1fr 1.3fr; }.contact-channel { padding: 19px; gap: 12px; } }
 @media (max-width: 800px) { .contact-direct-layout { grid-template-columns: 1fr; gap: 32px; } }
 @media (max-width: 480px) { .contact-channel-grid { grid-template-columns: 1fr; }.contact-channel-wide { grid-column: auto; } }
+
+/* Preserve the full VOXA showcase artwork in cards and case studies. */
+.project-screenshot-contain { object-fit: contain; background: #e8f1e9; }
+.case-content .project-screenshot-contain { height: auto; margin-top: 24px; border-radius: 8px; }
